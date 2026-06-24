@@ -1,6 +1,9 @@
 # AUTOGET
-
 Sistema de gestão para oficina mecânica desenvolvido com `Expo`, `React Native`, `TypeScript` e `Expo Router`.
+
+Repositório: https://github.com/AlessandroADS3/meuprimeiroprojetoAle
+
+Status: primeira versão publicada (tag `v0.1.0`).
 
 ## Destaques do projeto
 
@@ -66,6 +69,15 @@ npm install
 
 ```powershell
 npm start
+```
+
+### Scripts úteis
+
+```powershell
+npm run android      # rodar no emulador Android / Expo
+npm run web          # rodar versão web
+npm run ios:device   # abrir no dispositivo iOS via Expo Go
+npm run ios:build    # gerar build iOS com EAS
 ```
 
 ### Usar no iPhone com Expo Go
@@ -162,3 +174,7 @@ O roteiro da apresentação está em `docs/APRESENTACAO_PROJETO.md`.
 - para teste local, use um `iPhone` com `Expo Go` e o comando `npm run ios:device`;
 - para instalar em iPhone ou gerar `.ipa`, use `EAS Build` com `npm run ios:build`;
 - o estado local do app hoje persiste totalmente na `web`; em `iOS` o app funciona, mas os dados demonstrativos reiniciam ao fechar/reabrir até que uma persistência nativa seja adicionada.
+
+## Licença
+
+Este projeto está disponível sob a licença MIT — sinta-se livre para adaptar e contribuir.
